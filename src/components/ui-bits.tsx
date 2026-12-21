@@ -95,9 +95,9 @@ export function AppShell({ children }: { children: ReactNode }) {
           <Link to="/" className="flex items-center gap-2.5 outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-sm">
             <img src="icons/icon-192.png" alt="" className="size-7 rounded-sm" />
             <span className="text-[15px] font-extrabold tracking-tight">Rent Ledger</span>
-            <span className="hidden rounded-sm border border-border px-1.5 py-0.5 font-mono text-[10px] uppercase tracking-widest text-muted-foreground sm:inline-block">
+            {/* <span className="hidden rounded-sm border border-border px-1.5 py-0.5 font-mono text-[10px] uppercase tracking-widest text-muted-foreground sm:inline-block">
               Owners only
-            </span>
+            </span> */}
           </Link>
           <nav className="flex items-center gap-1" aria-label="Main">
             <NavLink
